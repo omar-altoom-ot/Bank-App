@@ -1,0 +1,34 @@
+{
+  "accounts": [
+    {
+      "id": 1,
+      "customerName": "Israa Othman",
+      "accountNumber": "123456",
+      "accountType": "Savings"
+    },
+    {
+      "id": 2,
+      "customerName": "Ahmad Zahran",
+      "accountNumber": "987654",
+      "accountType": "Student accounts"
+    },
+    {
+      "id": 3,
+      "customerName": "Sara Ali",
+      "accountNumber": "345678",
+      "accountType": "Current"
+    },
+    {
+      "id": 4,
+      "customerName": "Omar Khaled",
+      "accountNumber": "456789",
+      "accountType": "Savings"
+    },
+    {
+      "id": 5,
+      "customerName": "Lina Hassan",
+      "accountNumber": "567890",
+      "accountType": "Current"
+    }
+  ]
+}
